@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <button onclick="table()">click</button>
+
+    <p id="result" style="font-size: 20px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;" ></p>
+</body>
+</html>
+<script>
+      let countries = ['finland', 'iceland', 'netherland', 'ireland']
+      let newArr = []
+     console.log(countries);
+     for(let index = 4-1; index >=0; index--){
+        // console.log(countries[index]);
+        newArr.push(countries[index].toUpperCase())
+     
+        
+     }
+        console.log(newArr);
+
+    for (let index = 1; index < 13; index++) {
+       console.log(index);
+       
+        
+    }
+    function table(params) {
+       let value1 =Number(document.getElementById('num1').value.trim())
+    let value2 = Number(document.getElementById('num2').value.trim())
+    console.log(value1);
+    console.log(value2);
+
+
+    if (value1 === '' || value2 === '') {
+         alert('input are mandatory')
+    }else if (value1 > value2) {
+      alert('Range is invalid,  First value must not be greater than Second value')
+      
+    }else{
+      for (let i = value1; i <= value2; i++) {
+       for (let index = 1; index < 13; index++) {
+        let calc = (`${i}` * `${index}`)
+   
+           result.innerHTML +=   '<br> ' + `${i} * ${index}  = ${calc}` +'<br>'
+         
+       }
+         
+      }
+    }
+      
+    }
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+   //  for (let index = 5; index > 13; index++) {
+    
+    
+   
+     
+      
+   
+     
+
+   
+</script>
